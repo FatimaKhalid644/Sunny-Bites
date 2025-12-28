@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "386657108440",
+    "project_id": "sunny-bites-842d8",
+    "storage_bucket": "sunny-bites-842d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:386657108440:android:e16713923b7bea52d332ad",
+        "android_client_info": {
+          "package_name": "com.example.fruitsales_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3oLtDZlAyPTuett40F-d3F75M9gKnoTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
